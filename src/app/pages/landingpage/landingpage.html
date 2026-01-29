@@ -1,0 +1,24 @@
+<div id="bg">
+  
+
+
+
+@if(istrue){<div class="container d-flex justify-content-center align-items-center min-vh-100">
+  <div class="card shadow-lg p-4 text-center" style="max-width: 400px; width: 100%;">
+  <h1 class="fw-bold mb-4 text-primary">
+        {{userName.first}}
+    </h1>
+    <img id="img" src={{image}} alt="" srcset="">
+    <button  class="btn btn-primary btn-lg w-100"(click)="btnclick()">Next</button>
+    </div>
+</div>}
+@else {
+   <div class="container d-flex justify-content-center align-items-center min-vh-100">
+  <div class="card bg-dark shadow-lg p-4 text-center" style="max-width: 400px; width: 100%;">
+<img src='https://media.tenor.com/tKe_PFkn6mMAAAAM/clickhere-click.gif' class="rounded mb-4" alt="" srcset="">
+    <button  class="btn btn-primary btn-lg w-100"(click)="btnclick()">click</button>
+    </div>
+</div> 
+}
+
+</div>
